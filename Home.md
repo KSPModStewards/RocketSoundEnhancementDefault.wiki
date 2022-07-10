@@ -4,7 +4,7 @@ A Guide on how to use sounds and presets provided by Rocket Sound Enhancement De
 ## Adding Presets to Engines
 Configs provided by Rocket Sound Enhancement Default are balanced together in terms of Loudness to ensure consistency between parts, specifically Engines.
 
-Using RSE Default's **Presets** and [Preset Configurator](#Preset-Configurator) makes it easier to add new sounds to engines while ensuring consistency between engines.
+Using RSE Default's **Presets** and the **[Preset Configurator](#Preset-Configurator)** makes it easier to add new sounds to engines while ensuring consistency between engines.
 
 ### Config Example
 ```
