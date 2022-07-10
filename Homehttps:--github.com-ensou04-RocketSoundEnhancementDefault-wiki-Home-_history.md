@@ -1,5 +1,5 @@
 # Config Parity Modding Guide
-A Guide on how to use sounds and presets provided by Rocket Sound Enhancement Default for Part Mods. This guide assumes you already know your way around Kerbal Space Program Config Modding and Module Manager.
+A Guide on how to use sounds and presets provided by **Rocket Sound Enhancement Default** for Part Mods. This guide assumes you already know your way around [Kerbal Space Program Modding](https://forum.kerbalspaceprogram.com/index.php?/topic/170231-useful-references-for-modding-all-the-old-stickies/) and [Module Manager](https://github.com/sarbian/ModuleManager).
 
 ## Adding Presets to Engines
 Configs provided by Rocket Sound Enhancement Default are balanced together in terms of Loudness to ensure consistency between parts, specifically Engines.
