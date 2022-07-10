@@ -49,7 +49,7 @@ Adjusting pitch depends on what kind of sound you want. A general rule in RSE De
 | SRB_Medium		| RT-10 "Hammer"	|
 | SRB_Light			| F3S0 "Shrimp" 	|
 
-RSE Default Samples can accomadete a large range of pitch values due to how it was designed.
+RSE Default Samples can accommodate a large range of pitch values due to how it was designed.
 Based on tests, most samples can go down to `pitch = 0.75` and up to `pitch = 2.50` without loosing clarity and not end up sounding "artificial".
 
 ## References
