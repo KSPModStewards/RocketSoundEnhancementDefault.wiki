@@ -65,9 +65,9 @@ Based on tests, most samples can go down to `pitch = 0.75` and up to `pitch = 2.
 
 | 				| Lifter       	 		| Sustainer      	    | Vacuum      	 						|
 |--------------:|:---------------------:|:---------------------:|:-------------------------------------:|
-| Thrust Sample | `Liquid_*_Atm`		| `Liquid_*_Vac`		| `Liquid_*_Vac`						|
-| Burst	Sample	| `Liquid_Burst_Lifter`	| `Liquid_Burst_Bass`	| `Liquid_Burst` , `Liquid_Burst_Heavy`	|
-| Enage Sample	| `Liquid_Ignition-2`	| `Liquid_Ignition-2`	| `Liquid_Ignition-1`					|
+| Thrust Sample | `Liquid_*-Atm`		| `Liquid_*-Vac`		| `Liquid_*-Vac`						|
+| Burst	Sample	| `Liquid_Burst-Lifter`	| `Liquid_Burst-Bass`	| `Liquid_Burst` , `Liquid_Burst-Heavy`	|
+| Engage Sample	| `Liquid_Ignition-2`	| `Liquid_Ignition-2`	| `Liquid_Ignition-1`					|
 
 - Liquid_Heavy-Lifter
 - Liquid_Heavy-Sustainer
@@ -81,10 +81,10 @@ Based on tests, most samples can go down to `pitch = 0.75` and up to `pitch = 2.
 ### Liquid Engines Multi Mode Presets
 | 	 				| Sample 					|
 |:------------------|:-------------------------:|
-| Primary Engine 	| `Liquid_*_Vac`			|
-| Secondary Engine 	| `Liquid_*_Atm` 			|
-| Burst	Sample		| `Liquid_Burst` , `Liquid_Burst_Heavy`	|
-| Enage Sample		| `Liquid_Ignition-2` |
+| Primary Engine 	| `Liquid_*-Vac`			|
+| Secondary Engine 	| `Liquid_*-Atm` 			|
+| Burst	Sample		| `Liquid_Burst` , `Liquid_Burst-Heavy`	|
+| Engage Sample		| `Liquid_Ignition-2` |
 
 - Liquid_Heavy-Multi
 - Liquid_Medium-Multi
