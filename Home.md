@@ -4,9 +4,14 @@ A Guide on how to use sounds and presets provided by **Rocket Sound Enhancement 
 ## Adding Presets to Engines
 Configs provided by Rocket Sound Enhancement Default are balanced together in terms of Loudness to ensure consistency between parts, specifically Engines.
 
-Using RSE Default's **Presets** and the **[Preset Configurator](#Preset-Configurator)** makes it easier to add new sounds to engines while ensuring consistency between engines.
+### Preset Configurator
+Automatically generate a config with the appropriate volume by providing engine's `maxThrust` and `pitch`.
+A Google sheet reference of existing patches is also available.
+- [Preset Configurator](https://ensou04.github.io/RocketSoundEnhancementDefault/PresetConfigurator/)
+- [Google Sheet Config Reference](https://docs.google.com/spreadsheets/d/1kT4-j1Ki-yy9ZRZ1x-RsfWs65nVyHr2YL9ke7Sh2JJA/edit?usp=sharing)
 
 ### Config Example
+Using RSE Default's **Presets** and the **[Preset Configurator](#Preset-Configurator)** makes it easier to add new sounds to engines while ensuring consistency between engines.
 ```
 //  MR-8 'Allosaur' Liquid Methane Engine
 @PART[cryoengine-allosaur-1]:NEEDS[CryoEngines]:FOR[RocketSoundEnhancementDefault]
@@ -20,12 +25,6 @@ Using RSE Default's **Presets** and the **[Preset Configurator](#Preset-Configur
 }
 ```
 Depending on how your part is configured, the mod should automatically remove any stock sounds. If it doesn't, you'll have to remove them manually. To check if your engine is playing both RSE Default and Stock Sounds, go in the **RSE Settings** in-flight and set `Exterior Volume` to zero. There shouldn't be any engine sounds playing.
-
-### Preset Configurator
-Automatically generate a config with the appropriate volume by providing engine's `maxThrust` and `pitch`.
-A Google sheet reference of existing patches is also available.
-- [Preset Configurator](https://ensou04.github.io/RocketSoundEnhancementDefault/PresetConfigurator/)
-- [Google Sheet Config Reference](https://docs.google.com/spreadsheets/d/1kT4-j1Ki-yy9ZRZ1x-RsfWs65nVyHr2YL9ke7Sh2JJA/edit?usp=sharing)
 
 ### Volume
 The **Preset Configurator** uses a map of Loudness Values "[LUFS](https://en.wikipedia.org/wiki/LKFS)" adjusted based on the selected Preset and Pitch. Check the [Engine Loudness Map](#Engine-Loudness-Scale) for reference.
