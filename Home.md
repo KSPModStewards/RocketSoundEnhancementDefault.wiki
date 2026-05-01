@@ -7,7 +7,7 @@ Configs provided by Rocket Sound Enhancement Default are balanced together in te
 ### Preset Configurator
 Automatically generate a config with the appropriate volume by providing engine's `maxThrust` and `pitch`.
 A Google sheet reference of existing patches is also available.
-- **[Preset Configurator](https://ensou04.github.io/RocketSoundEnhancementDefault/PresetConfigurator/)**
+- **[Preset Configurator](https://kspmodstewards.github.io/RocketSoundEnhancementDefault/PresetConfigurator/)**
 - **[Google Sheet Config Reference](https://docs.google.com/spreadsheets/d/1kT4-j1Ki-yy9ZRZ1x-RsfWs65nVyHr2YL9ke7Sh2JJA/edit?usp=sharing)**
 
 ### Config Example
